@@ -1,0 +1,46 @@
+.container {
+    display: flex; /
+    justify-content: space-around; 
+    gap: 20px; 
+    padding: 15px;
+}
+
+.box {
+    width: 20%; 
+    height: 18vw;
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+    margin-left: auto; 
+    margin-right: auto; 
+    box-sizing: border-box; 
+}
+
+#op {
+    padding-left: 15px;
+    margin-left: 15px;
+    width: 50%;
+    font-style: italic;
+    background-color: lightblue;
+    display: block;
+}
+
+#foorter{
+    opacity: 25%;
+    size: 10px;
+    margin-top: 50px;
+}
+*{
+    background-color: seagreen;
+    font-family: sans-serif;
+
+}
+
+nav{
+    color: ;
+
+}
+#hob{
+    background-color: pink;
+}
